@@ -40,6 +40,7 @@ class _SettingsState extends State<Settings> {
               });
             },
           ),
+
           SwitchListTile(
             secondary: const Icon(Icons.dark_mode),
             title: const Text('Dark Mode'),
@@ -51,7 +52,9 @@ class _SettingsState extends State<Settings> {
               });
             },
           ),
+
           const Divider(),
+
           const Padding(
             padding: EdgeInsets.all(10),
             child: Text(
@@ -59,6 +62,7 @@ class _SettingsState extends State<Settings> {
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
           ),
+
           ListTile(
             leading: const Icon(Icons.privacy_tip),
             title: const Text('Privacy'),
@@ -69,6 +73,7 @@ class _SettingsState extends State<Settings> {
               );
             },
           ),
+
           ListTile(
             leading: const Icon(Icons.security),
             title: const Text('Security'),
@@ -79,7 +84,9 @@ class _SettingsState extends State<Settings> {
               );
             },
           ),
+
           const Divider(),
+
           const Padding(
             padding: EdgeInsets.all(10),
             child: Text(
@@ -87,11 +94,13 @@ class _SettingsState extends State<Settings> {
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
           ),
+
           const ListTile(
             leading: Icon(Icons.info),
             title: Text('About App'),
             subtitle: Text('Version 1.0.0'),
           ),
+
           ListTile(
             leading: const Icon(Icons.delete, color: Colors.red),
             title: const Text(

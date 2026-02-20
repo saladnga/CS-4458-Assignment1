@@ -30,6 +30,7 @@ class _HomeState extends State<Home> {
             _currentIndex = index;
           });
         },
+
         selectedItemColor: Colors.deepPurpleAccent,
         unselectedItemColor: Colors.grey,
         items: const [
@@ -76,6 +77,7 @@ class Dashboard extends StatelessWidget {
             ),
           ],
         ),
+
         backgroundColor: Colors.deepPurpleAccent,
         automaticallyImplyLeading: false,
         actions: [
@@ -112,6 +114,7 @@ class Dashboard extends StatelessWidget {
           ),
         ],
       ),
+
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(
@@ -153,6 +156,7 @@ class Dashboard extends StatelessWidget {
                       ),
                     ],
                   ),
+
                   const SizedBox(height: 12),
 
                   Row(
@@ -175,7 +179,9 @@ class Dashboard extends StatelessWidget {
                           ),
                         ),
                       ),
+
                       const SizedBox(width: 12),
+
                       Expanded(
                         child: Card(
                           elevation: 2,

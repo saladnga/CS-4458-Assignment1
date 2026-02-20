@@ -18,6 +18,7 @@ class User {
   });
 }
 
+// Mock Data
 const User demoUser = User(
   id: '1',
   name: 'Vu Hoang',

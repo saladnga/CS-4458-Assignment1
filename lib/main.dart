@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_app/home.dart';
+import 'package:flutter_app/dashboard.dart';
 import 'login.dart';
 
 void main() {

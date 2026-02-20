@@ -11,6 +11,7 @@ class Profile extends StatelessWidget {
         automaticallyImplyLeading: false,
         backgroundColor: Colors.deepPurpleAccent,
       ),
+
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -23,7 +24,11 @@ class Profile extends StatelessWidget {
                   const CircleAvatar(
                     radius: 60,
                     backgroundColor: Colors.white,
-                    child: Icon(Icons.person, size: 80, color: Colors.deepPurpleAccent),
+                    child: Icon(
+                      Icons.person,
+                      size: 80,
+                      color: Colors.deepPurpleAccent,
+                    ),
                   ),
                   const SizedBox(height: 10),
                   Text(
@@ -41,6 +46,7 @@ class Profile extends StatelessWidget {
                 ],
               ),
             ),
+
             Padding(
               padding: const EdgeInsets.all(16),
               child: Column(
